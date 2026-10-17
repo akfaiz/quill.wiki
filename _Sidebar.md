@@ -30,5 +30,4 @@
 **Guides**
 - [Cookbook](Cookbook)
 - [FAQ](FAQ)
-- [Migrating to 0.2](Migrating-to-0.2)
 - [Contributing](Contributing)

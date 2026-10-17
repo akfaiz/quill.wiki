@@ -16,7 +16,7 @@ Yes. `db.Use(dialect)` only builds SQL. Use `ToSQL()` and run the result with an
 
 ### Is it production ready?
 
-quill is pre-1.0 (v0.2.0). The API changed between 0.1 and 0.2 (see [Migrating to 0.2](Migrating-to-0.2)) and may change again before 1.0. Pin the version and read the changelog on upgrade.
+quill is pre-1.0 (v0.2.0). The API changed between 0.1 and 0.2 and may change again before 1.0. Pin the version and read the [changelog](https://github.com/akfaiz/quill/blob/main/CHANGELOG.md) before you upgrade.
 
 ### Can I use it with `*sql.Tx` or `*sql.Conn`?
 
@@ -27,10 +27,6 @@ Yes. `db.New` accepts anything with `QueryContext` and `ExecContext`. A `db.New(
 ### My code says `db.Select undefined` or `conn.Select undefined`
 
 You have a local variable called `db` that hides the package. Rename the variable to `conn`.
-
-### `undefined: db.Table` / `NewQuery` / `NewBuilder`
-
-These were removed in 0.2. Use `conn.Select().From("t")`, `conn.Insert("t")`, `conn.Update("t")`, `conn.Delete("t")`. See [Migrating to 0.2](Migrating-to-0.2).
 
 ### I get `db.ErrNotBound`
 

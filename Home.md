@@ -84,7 +84,6 @@ New here? Read these three in order:
 | [API Overview](API-Overview) | Types, options, package functions |
 | [Cookbook](Cookbook) | Task-based recipes |
 | [FAQ](FAQ) | Common questions and gotchas |
-| [Migrating to 0.2](Migrating-to-0.2) | Upgrade guide from 0.1.x |
 | [Contributing](Contributing) | Repository layout, tests, adding a method or dialect |
 
 ## Conventions used in this wiki
