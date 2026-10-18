@@ -1,5 +1,3 @@
-# quill wiki
-
 **quill** is a fluent SQL query builder for Go with an API inspired by Laravel's query builder. It builds SQL plus bind arguments, and can optionally run them through `database/sql`.
 
 **It is not an ORM.** There are no models, relations, lifecycle hooks or migrations. You keep control of the SQL.

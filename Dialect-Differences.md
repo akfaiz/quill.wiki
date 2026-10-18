@@ -1,5 +1,3 @@
-# Dialect Differences
-
 You choose the dialect once, with `db.Use(dialect)` or `db.New(conn, dialect)`. The builder API is the same for all of them. This page lists what differs underneath and where a feature is missing.
 
 | Dialect | Constant |

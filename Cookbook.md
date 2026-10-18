@@ -1,5 +1,3 @@
-# Cookbook
-
 Task-based recipes. Each one is self-contained. Assume `conn := db.New(sqlDB, db.Postgres)` unless noted.
 
 1. [Search endpoint with optional filters](#1-search-endpoint-with-optional-filters)

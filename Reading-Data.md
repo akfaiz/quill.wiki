@@ -1,5 +1,3 @@
-# Reading Data
-
 These methods need a `DB` created with `db.New(conn, dialect)`. All take a `context.Context` first, honour cancellation, and always close their rows.
 
 The readers live on `*db.SelectBuilder`. Write builders have their own executors (`Exec`, and `Get` for `RETURNING`), see [Writing Data](Writing-Data).

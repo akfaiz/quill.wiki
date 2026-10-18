@@ -1,5 +1,3 @@
-# Struct Mapping
-
 One set of `db` tags drives both reading (scanning rows into structs) and writing (`Rows`, `SetRow`).
 
 **On this page:** [Tags](#tags) · [Writing structs](#writing-structs) · [Rules for writes](#rules-for-writes) · [The omitempty trap](#the-omitempty-trap) · [Returning rows](#returning-rows) · [db.Row](#dbrow)

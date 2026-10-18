@@ -1,5 +1,3 @@
-# Joins
-
 Joins are available on select, update and delete builders. Examples use `conn.Select()`.
 
 **On this page:** [Simple joins](#simple-joins) · [Complex conditions](#complex-conditions) · [Subquery joins](#subquery-joins) · [Lateral joins](#lateral-joins) · [Dialect notes](#dialect-notes)

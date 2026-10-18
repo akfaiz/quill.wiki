@@ -1,5 +1,3 @@
-# JSON Support
-
 quill uses one syntax for JSON paths, `column->a->b[0]`, and renders the right SQL for each dialect.
 
 **On this page:** [Reading JSON](#reading-json) · [JSON conditions](#json-conditions) · [Updating JSON paths](#updating-json-paths) · [Per-dialect behaviour](#per-dialect-behaviour)

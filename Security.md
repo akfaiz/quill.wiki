@@ -1,5 +1,3 @@
-# Security
-
 What quill protects you from, what it cannot, and what to do about the rest. Each section names its risk area.
 
 **On this page:** [Injection](#injection) · [Raw SQL](#raw-sql) · [Dynamic identifiers](#dynamic-identifiers) · [Mass writes](#mass-writes) · [Logging and personal data](#logging-and-personal-data) · [Cursors](#cursors) · [Resource handling](#resource-handling) · [Checklist](#checklist)

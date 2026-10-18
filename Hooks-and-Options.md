@@ -1,5 +1,3 @@
-# Hooks and Options
-
 Options are passed to `db.New` or `db.Use`.
 
 | Option | Effect |

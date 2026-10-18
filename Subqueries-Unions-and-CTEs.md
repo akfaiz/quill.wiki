@@ -1,5 +1,3 @@
-# Subqueries, Unions and CTEs
-
 **On this page:** [Subqueries](#subqueries) · [Unions](#unions) · [Common table expressions](#common-table-expressions) · [Recursive CTEs](#recursive-ctes) · [CTEs on writes](#ctes-on-writes)
 
 ## Subqueries

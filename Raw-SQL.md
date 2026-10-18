@@ -1,5 +1,3 @@
-# Raw SQL
-
 When the builder cannot express something, drop to raw SQL. This is the one place where quill cannot protect you, so read the rules.
 
 **On this page:** [Expressions](#expressions) · [Placeholders](#placeholders) · [Raw methods](#raw-methods) · [Raw statements](#raw-statements) · [Safety rules](#safety-rules)

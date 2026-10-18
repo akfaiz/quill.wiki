@@ -1,5 +1,3 @@
-# Transactions
-
 ```go
 err := conn.Transaction(ctx, func(tx *db.DB) error {
     if _, err := tx.Update("accounts").Decrement("balance", 50).Where("id", 1).Exec(ctx); err != nil {

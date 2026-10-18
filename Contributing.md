@@ -1,5 +1,3 @@
-# Contributing
-
 A summary of the repository's `CONTRIBUTING.md`. The file in the repository is authoritative.
 
 **On this page:** [Repository layout](#repository-layout) · [Running tests](#running-tests) · [Conventions](#conventions) · [Adding a builder method](#adding-a-builder-method) · [Adding a dialect](#adding-a-dialect)

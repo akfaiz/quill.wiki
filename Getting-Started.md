@@ -1,5 +1,3 @@
-# Getting Started
-
 This page takes you from `go get` to running your first queries.
 
 **On this page:** [Install](#install) · [Choose a mode](#choose-a-mode) · [Build only](#build-only) · [Build and run](#build-and-run) · [Options](#options) · [Your first queries](#your-first-queries) · [Next steps](#next-steps)

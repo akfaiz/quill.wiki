@@ -1,5 +1,3 @@
-# Core Concepts
-
 Read this once. It explains the rules every builder follows, so the rest of the wiki makes sense.
 
 **On this page:** [The big picture](#the-big-picture) · [One builder per statement](#one-builder-per-statement) · [Builders are mutable](#builders-are-mutable) · [Errors are collected](#errors-are-collected) · [Must variants](#must-variants) · [Subqueries are snapshots](#subqueries-are-snapshots) · [Concurrency](#concurrency) · [Safe by default](#safe-by-default) · [Types at a glance](#types-at-a-glance)

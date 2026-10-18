@@ -1,5 +1,3 @@
-# Pagination and Chunking
-
 Two jobs, four tools. Pick by what you need.
 
 | Need | Use |

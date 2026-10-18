@@ -1,5 +1,3 @@
-# Select Queries
-
 Everything about the shape of a `SELECT`, apart from conditions ([Where Clauses](Where-Clauses)), [Joins](Joins) and [Subqueries, Unions and CTEs](Subqueries-Unions-and-CTEs).
 
 Examples show PostgreSQL SQL. `ToSQL()` returns `(sql string, args []any, err error)`.

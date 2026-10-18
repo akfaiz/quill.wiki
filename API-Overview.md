@@ -1,5 +1,3 @@
-# API Overview
-
 A map of the public surface of `github.com/akfaiz/quill/db`. For signatures and doc comments, use pkg.go.dev or `go doc`:
 
 ```sh

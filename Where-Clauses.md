@@ -1,5 +1,3 @@
-# Where Clauses
-
 The `Where*` family is shared by select, update and delete builders (and by the `WhereClause` passed to group callbacks).
 
 **On this page:** [Basic forms](#basic-forms) · [Allowed operators](#allowed-operators) · [Grouping](#grouping) · [IN, BETWEEN, NULL, LIKE](#in-between-null-like) · [Several columns, rows, existence](#several-columns-rows-existence) · [Date and time parts](#date-and-time-parts) · [Every Or variant](#or-variants)

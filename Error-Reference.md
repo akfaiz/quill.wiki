@@ -1,5 +1,3 @@
-# Error Reference
-
 All errors are **sentinel values**. Test them with `errors.Is`. Errors from deeper layers wrap these, so `errors.Is` keeps working through wrapped chains.
 
 ```go

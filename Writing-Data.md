@@ -1,5 +1,3 @@
-# Writing Data
-
 Each write statement has its own builder. `Exec(ctx)` runs it and returns the rows affected (`int64`). `ToSQL()` returns the statement instead of running it, so the same code works with `db.Use(...)`.
 
 | Start with | Builder | Accepts |

@@ -1,5 +1,3 @@
-# FAQ and Troubleshooting
-
 ## General
 
 ### Is quill an ORM?

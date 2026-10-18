@@ -1,5 +1,3 @@
-# Typed API
-
 The core API fills a destination you pass in: `Get(ctx, &users)`. The typed API, `db.Query[T]`, **returns** typed values and can find the table name from the struct itself.
 
 It is **select-only**. Writes with structs go through the write builders (`Insert(...).Rows(...)`, `Update(...).SetRow(...)`), see [Struct Mapping](Struct-Mapping).
